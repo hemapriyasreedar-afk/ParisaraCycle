@@ -1,18 +1,33 @@
+# Built artifacts
+bin/
+gen/
+out/
+build/
+.gradle/
+
+# Android Studio / IntelliJ
+.idea/
 *.iml
-.gradle
-/local.properties
-/secrets.properties
+*.iws
+*.ipr
+
+# Local configuration file (contains local paths, etc)
+local.properties
+
+# Secrets
+secrets.properties
 google-services.json
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
+
+# Log files
+*.log
+
+# Android Captures
+captures/
+
+# NDK
+.externalNativeBuild/
+.cxx/
+
+# OS Files
 .DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-*.externalNativeBuild
-*.cxx
+Thumbs.db
